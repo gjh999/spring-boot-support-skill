@@ -1,0 +1,4 @@
+interface:
+  display_name: "Spring Project"
+  short_description: "Bootstrap a Spring Boot project skeleton"
+  default_prompt: "Use $spring-boot-project to bootstrap a Spring Boot project skeleton."

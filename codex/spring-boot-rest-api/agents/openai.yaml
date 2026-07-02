@@ -1,0 +1,4 @@
+interface:
+  display_name: "Spring REST API"
+  short_description: "Design a REST API (DTO, validation, errors)"
+  default_prompt: "Use $spring-boot-rest-api to design REST DTOs, validation and error handling."

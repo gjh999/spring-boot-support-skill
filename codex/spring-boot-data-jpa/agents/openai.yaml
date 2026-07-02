@@ -1,0 +1,4 @@
+interface:
+  display_name: "Spring Data JPA"
+  short_description: "Design the JPA persistence layer"
+  default_prompt: "Use $spring-boot-data-jpa to design entities, repositories and JPA persistence."

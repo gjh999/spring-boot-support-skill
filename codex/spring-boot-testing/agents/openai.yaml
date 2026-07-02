@@ -1,0 +1,4 @@
+interface:
+  display_name: "Spring Testing"
+  short_description: "Write Spring Boot tests"
+  default_prompt: "Use $spring-boot-testing to write unit, slice and integration tests."

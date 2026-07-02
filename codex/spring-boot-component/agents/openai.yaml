@@ -1,0 +1,4 @@
+interface:
+  display_name: "Spring Component"
+  short_description: "Scaffold a Spring Boot feature (CRUD)"
+  default_prompt: "Use $spring-boot-component to scaffold a Spring Boot feature (controller/service/repository/entity/DTO)."

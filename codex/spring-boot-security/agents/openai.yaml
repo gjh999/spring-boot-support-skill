@@ -1,0 +1,4 @@
+interface:
+  display_name: "Spring Security"
+  short_description: "Configure Spring Security 6 auth"
+  default_prompt: "Use $spring-boot-security to configure authentication and authorization."
